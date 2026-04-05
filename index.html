@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Access...</title>
+
+<style>
+body {
+    background: black;
+    color: #00ff00;
+    font-family: monospace;
+    padding: 30px;
+}
+
+#terminal {
+    font-size: 20px;
+    line-height: 1.6;
+    white-space: pre-line;
+}
+</style>
+
+</head>
+<body>
+
+<div id="terminal"></div>
+
+<script>
+
+let lines = [
+"> initializing system...",
+"> scanning network...",
+"> detecting device...",
+"> user found: [Маша]",
+"> checking data...",
+"> status: WERY COOL 🎂",
+"> updating age...",
+"> SUCCESS ✔",
+"",
+"> injecting happiness...",
+"> ERROR: too much happiness 💥",
+"",
+"> generating message...",
+"",
+"🎉 С ДНЕМ НАРОДЖЕННЯ🎉",
+"",
+"Бажаю тобі щоб всі твої мрії здійснювалися",
+"Щоб була такою ж впевненою, сильною, красивою та розумною",
+"",
+"Нехай в жииті буде:",
+"+100 к настрою",
+"+1000 к вдачі",
+"+∞ до щастя",
+"",
+"> system message: Бажаю успіхів в житті"
+];
+
+let i = 0;
+
+function typeLine() {
+    if (i < lines.length) {
+        document.getElementById("terminal").innerHTML += lines[i] + "\n";
+        i++;
+        setTimeout(typeLine, 700);
+    }
+}
+
+typeLine();
+
+</script>
+
+</body>
+</html>
